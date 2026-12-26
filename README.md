@@ -1,6 +1,6 @@
 <div align="center">
 
-# FOAD EBRAHIMI
+# Foad Ebrahimi
 
 **FRONTEND ENGINEER** · Building products, not just interfaces.
 
@@ -90,6 +90,7 @@ Open to interesting frontend opportunities, collaborations, and conversations ar
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/foadebarhimi)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-111111?style=for-the-badge&logo=telegram&logoColor=ffffff)](https://t.me/foadEbrahimii)
 [![Email](https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:fwad40901@gmail.com)
+[![Email](https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=ffffff)](https://www.instagram.com/foad.dev)
 
 ---
 
